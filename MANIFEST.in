@@ -1,5 +1,5 @@
 include README.md .env.example
-include assets/mater-demo-cover.jpg assets/mater-teaser.webp
+include assets/mater-demo-cover.jpg assets/mater-teaser.avif assets/mater-teaser.mp4
 include assets/mida-mark.svg assets/assessment-distribution.png
 recursive-include configs *.json
 recursive-include prompts *.txt *.json
