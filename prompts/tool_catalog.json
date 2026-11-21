@@ -1,0 +1,343 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "measure.task_assessment",
+      "description": "Retrieve a recorded specialist assessment for the selected task and current case. Does not rerun a detector. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id from the input. Not an image ID."
+          },
+          "task_id": {
+            "type": "string",
+            "enum": [
+              "building_damage_assessment",
+              "landslide_extent_assessment",
+              "landslide_change_assessment",
+              "flood_extent_assessment",
+              "road_impact_assessment",
+              "road_blockage_assessment"
+            ],
+            "description": "Choose one assessment type from this global enumeration; it is not a scene-specific recommendation."
+          }
+        },
+        "required": [
+          "case_id",
+          "task_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "gis.model_candidate_intersection",
+      "description": "Retrieve recorded candidate geometry intersections for this case, preserving the recorded region and units. No new GIS computation. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id from the input. Not an image ID."
+          }
+        },
+        "required": [
+          "case_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "gis.prediction_population",
+      "description": "Retrieve recorded population-grid overlap with the recorded predicted region. Spatial proxy, not a confirmed affected-person count. No new GIS computation. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id from the input. Not an image ID."
+          }
+        },
+        "required": [
+          "case_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "gis.model_candidate_native_terrain_relation",
+      "description": "Retrieve recorded candidate/background terrain-channel comparisons. Not a causal risk prediction. No new GIS computation. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id from the input. Not an image ID."
+          }
+        },
+        "required": [
+          "case_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "gis.predicted_region_historical_context",
+      "description": "Retrieve recorded historical road/facility context around the recorded predicted region. No new map query. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id from the input. Not an image ID."
+          }
+        },
+        "required": [
+          "case_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mission.read_evidence",
+      "description": "Read the recorded candidate-area or road specialist evidence for this case. Not a universal scene overview. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id from the input. Not an image ID."
+          }
+        },
+        "required": [
+          "case_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "planning.inspection_capacity",
+      "description": "Calculate inspection capacity from returned metric candidate area and standing resource assumptions. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area_evidence_ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Successful same-session mission.read_evidence receipt containing candidate_footprint_area in m2."
+          }
+        },
+        "required": [
+          "area_evidence_ref"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "planning.road_service_context",
+      "description": "Read the bound road-access and mapped-hospital context for a returned road evidence receipt. No route is calculated by this call. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "road_evidence_ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Successful same-session mission.read_evidence receipt for this road observation."
+          }
+        },
+        "required": [
+          "road_evidence_ref"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "planning.medical_access_candidates",
+      "description": "Calculate and check routes for all access/hospital pairs in the returned context on its frozen graph. The recommended route is the algorithmic shortest feasible candidate, not a model-selected route. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "spatial_context_ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Successful same-session planning.road_service_context receipt."
+          }
+        },
+        "required": [
+          "spatial_context_ref"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "evidence.delivered_reports",
+      "description": "Read delivered official reports by the fixed cutoff. Returns all native quantities; does not choose a quantity to analyze. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sequence_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Current observation_id of the delivered-report sequence."
+          }
+        },
+        "required": [
+          "sequence_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "analysis.impact_evolution",
+      "description": "Calculate temporal changes for the exact native quantity and unit chosen by you from returned reports. No automatic choice of metric. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "report_evidence_ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Successful same-session evidence.delivered_reports receipt."
+          },
+          "native_path": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 3,
+            "maxItems": 3,
+            "description": "Exactly three native keys relative to each report.consequences: [category_key, subcategory_key, quantity_key], i.e. consequences[category_key][subcategory_key][quantity_key]. Do not include reports, report indices, or consequences itself. Choose keys and their unit from the returned reports; no metric is preselected."
+          },
+          "native_unit": {
+            "type": "string",
+            "minLength": 0,
+            "description": "Exact native unit of the quantity you selected. The empty string is valid only when it is the exact native unit in the returned report; do not invent a unit."
+          }
+        },
+        "required": [
+          "report_evidence_ref",
+          "native_path",
+          "native_unit"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "vis.impact_timeline",
+      "description": "Render the quantity selected in a returned temporal analysis as SVG. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "analysis_evidence_ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Successful same-session analysis.impact_evolution receipt."
+          }
+        },
+        "required": [
+          "analysis_evidence_ref"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "evidence.read_detail",
+      "description": "Read exact same-session source details by JSON Pointer relative to the underlying result. Empty string selects the root; never prefix with /result. Missing data returns unavailable, not a negative disaster finding.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "A successful evidence_ref returned in this session, never an image_ref."
+          },
+          "json_pointer": {
+            "type": "string",
+            "description": "JSON Pointer relative to the receipt result root. Empty string means root."
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Zero-based array offset; use 0 for objects and scalars."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Array page size, an integer from 1 through 16."
+          }
+        },
+        "required": [
+          "evidence_ref",
+          "json_pointer",
+          "offset",
+          "limit"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "analysis.surface_water_evolution",
+      "description": "Measure observed surface-water changes from the delivered, co-registered dated raster products. Uses only common observable support. Water products are not flood truth. Missing data returns unavailable.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "case_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

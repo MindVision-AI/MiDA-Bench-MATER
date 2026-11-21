@@ -1,0 +1,7 @@
+{
+  "format_version": 1,
+  "data_root": "/external/mida-data",
+  "episodes": "public/episodes.jsonl",
+  "scene_count": 500,
+  "assets": []
+}

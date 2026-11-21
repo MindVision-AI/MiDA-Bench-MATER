@@ -1,0 +1,63 @@
+{
+  "model_id": "internlm/Intern-Decision-4B",
+  "model_revision": "0e5e6aa7d6d750e2b1504ba11a8136cb58aeb3cd",
+  "upstream_commit": "3572c8a68b5df5dafe02d0e093989ba8ec0183bc",
+  "seed": 20261014,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "dtype": "float32",
+    "targets": [
+      "self_attn.q_proj",
+      "self_attn.v_proj",
+      "linear_attn.in_proj_qkv",
+      "linear_attn.out_proj"
+    ],
+    "vision_projector_and_base_frozen": true
+  },
+  "inference": {
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "max_input_tokens": 8192,
+    "calibration_temperature": 1.0,
+    "sampling": false,
+    "generate": false
+  },
+  "processor_contract": {
+    "per_image_max_pixels": 1048576,
+    "per_image_min_pixels": 65536,
+    "policy": "Apply the same full-image resize bounds in training and inference. Read the first frame of MPO images.",
+    "reason": "The size bounds reduce the token count of high-resolution inputs."
+  },
+  "training": {
+    "epochs": 4,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "gradient_accumulation": 1,
+    "gradient_clip": 1.0,
+    "binary_ce_weight": 1.0,
+    "checkpoint_selection": "fixed_final_epoch4_last",
+    "loss_mask": "Balanced full-vocabulary CE + binary CE on known labels, six answer-free causal probes"
+  },
+  "batching": {
+    "global_batch_size": 24,
+    "per_gpu_batch_size": 8,
+    "world_size": 3,
+    "gradient_accumulation_steps": 1,
+    "bucket_size": 240,
+    "grouping": "shuffle then label-blind length grouping, shuffle global batch order",
+    "tail": "The final batch contains 15 scenes, with five per rank.",
+    "gradient_reduction": "SUM of local loss gradients scaled by actual global scene count",
+    "padding": "right padding; original per-row marker readouts, independent BxL sequences; no packing",
+    "cpu_workers_per_rank": 4
+  },
+  "task_order": [
+    "building_damage_assessment",
+    "landslide_extent_assessment",
+    "landslide_change_assessment",
+    "flood_extent_assessment",
+    "road_impact_assessment",
+    "road_blockage_assessment"
+  ]
+}

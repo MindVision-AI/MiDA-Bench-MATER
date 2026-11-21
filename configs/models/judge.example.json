@@ -1,0 +1,9 @@
+{
+  "model": "gpt-6.1-sol",
+  "endpoint_env": "MIDA_API_ENDPOINT",
+  "key_env": "MIDA_API_KEY",
+  "parameters": {
+    "reasoning_effort": "low"
+  },
+  "timeout_seconds": 180
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "local",
+  "model_root": "/external/models/Qwen3.5-4B",
+  "origin_lock": "/external/models/MODEL_ORIGIN_LOCK.json",
+  "image_registry": "/external/data/image_registry.json",
+  "adapter": "/external/models/B_adapter.safetensors",
+  "adapter_sha256": "d8ab1e16379dd2874124eb2a7df9be4cd41cea10870eccb853ac4af8a4aa57a7",
+  "device": "cuda:0"
+}

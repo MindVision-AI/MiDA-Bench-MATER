@@ -1,0 +1,14 @@
+{
+  "upstream": "/external/Intern-Decision",
+  "checkpoint": "/external/models/Intern-Decision-4B",
+  "adapter": "/external/models/A_adapter.pt",
+  "adapter_sha256": "586ccd62b0ef3e437d12dfadeecc0aba836088e4652181d985d71dfdbc1ece9d",
+  "task_fields": {
+    "building_damage_assessment": "assessment_1",
+    "landslide_extent_assessment": "assessment_2",
+    "landslide_change_assessment": "assessment_3",
+    "flood_extent_assessment": "assessment_4",
+    "road_impact_assessment": "assessment_5",
+    "road_blockage_assessment": "assessment_6"
+  }
+}

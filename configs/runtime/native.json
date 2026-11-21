@@ -1,0 +1,29 @@
+{
+  "additional_requests_outside_budget": 0,
+  "assistant_language": "English",
+  "automatic_retry": false,
+  "empty_A_skips_B": true,
+  "episode_entrypoint": "mida.agent.executor:one_episode",
+  "evidence_endpoint": "mida.tools.server",
+  "failed_attempts_consume_budget": true,
+  "final_generation_has_no_tools": true,
+  "final_generation_policy": {
+    "tool_choice": "none"
+  },
+  "max_B_generations": 9,
+  "max_calls_per_generation": 1,
+  "max_context_tokens": 16384,
+  "max_new_tokens_per_generation": 2048,
+  "max_tool_calls": 8,
+  "non_English_output": "Reject unmodified reply; generic English feedback inside the same budget; no translation.",
+  "protocol_feedback_within_budget": true,
+  "repeat_guard": true,
+  "scene_tool_filter": false,
+  "stable_evidence_ids": true,
+  "schema_errors_are_tool_failures": true,
+  "shared_mission_file": "prompts/standing_mission.txt",
+  "teacher_plan_provided": false,
+  "tool_presentation_language": "English_only",
+  "unknown_source_language": "stop with English language-contract error; preserve source; no guessed translation",
+  "protocol": "native_tool_execution"
+}

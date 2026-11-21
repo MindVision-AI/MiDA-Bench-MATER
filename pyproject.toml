@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mida-bench"
+version = "0.1.0rc1"
+description = "Mission-driven disaster assessment with MATER"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+tools = ["numpy", "Pillow", "networkx", "pyproj", "rasterio", "shapely", "mcp==1.26.0"]
+models = ["torch==2.8.0", "transformers==5.14.1", "safetensors", "Pillow", "numpy"]
+test = []
+
+[tool.setuptools]
+packages = [
+    "mida",
+    "mida.agent",
+    "mida.evaluation",
+    "mida.tools",
+    "mida.training",
+    "mida.resources.configs",
+    "mida.resources.prompts",
+]
+
+[tool.setuptools.package-dir]
+"mida.resources.configs" = "configs"
+"mida.resources.prompts" = "prompts"
+
+[tool.setuptools.package-data]
+"mida.resources.configs" = ["*.json", "**/*.json"]
+"mida.resources.prompts" = ["*.txt", "*.json"]
