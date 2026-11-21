@@ -5,8 +5,6 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/mater-demo-cover.jpg">
     <img src="assets/mater-teaser.avif" width="100%" alt="Hurricane Harvey imagery, a query and mission comparison, flood and road evidence, a detour from a candidate pickup point to Memorial Hermann Hospital, and a separate MATER stopping example">
   </picture>
-  <br>
-  <a href="assets/mater-teaser.mp4">Watch the MP4</a>
 </p>
 
 <p align="center">
