@@ -27,8 +27,6 @@ Of the 500 evaluation scenes, 188 warrant no assessment. MATER's assessment exec
 
 ### Dataset examples
 
-[Download the two training examples (ZIP)](assets/mida-training-examples.zip?raw=true). Each example includes the observations, six assessment labels, tool calls, returned evidence and the teacher's final report.
-
 **One flood assessment across three dates.** In Rio Grande do Sul, Brazil, Sentinel-2 imagery shows open water expanding from April to May 2024 and receding by June. The lower row highlights OPERA DSWx-HLS open-water pixels within the 1,879.29 ha observable on all three dates. The area labels give the water coverage on each observation date. Contains modified Copernicus Sentinel data (2024). [OPERA DSWx-HLS, NASA PO.DAAC](https://doi.org/10.5067/OPDSW-PL3V1)
 
 <p align="center">
