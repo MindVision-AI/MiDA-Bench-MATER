@@ -27,13 +27,15 @@ Of the 500 evaluation scenes, 188 warrant no assessment. MATER's assessment exec
 
 ### Dataset examples
 
-**One aerial image, three assessments.** In RescueNet scene 11028, a damaged building is visible at upper right and an obstruction crosses the road at lower left. The scene warrants three assessments: building damage, road impact, and local road blockage. The overlay shows the two corresponding classes in the original RescueNet annotation.
+[Download the two training examples (ZIP)](assets/mida-training-examples.zip?raw=true). Each example includes the observations, six assessment labels, tool calls, returned evidence and the teacher's final report.
+
+**Landslide extent and terrain context.** In Landslide4Sense tile 626, the reference mask follows a scar on the left side of the image. The teacher estimates the extent of a model-derived candidate, then checks how much of it falls on relatively steep or elevated terrain. The archive includes the RGB observation, the original 14-channel patch and the reference mask. [Ghorbanzadeh et al., CC BY 4.0](https://doi.org/10.5281/zenodo.10463239)
 
 <p align="center">
-  <img src="assets/sample-rescuenet.jpg" width="620" alt="RescueNet aerial observation beside its annotation, with the damaged building in orange and the blocked road in blue">
+  <img src="assets/sample-landslide.jpg" width="620" alt="Landslide4Sense RGB observation and the same view with the native landslide annotation overlaid in orange">
 </p>
 
-**One flood assessment across three dates.** In Rio Grande do Sul, Brazil, Sentinel-2 imagery shows open water expanding from April to May 2024 and receding by June. The lower row highlights OPERA DSWx-HLS open-water pixels within the 1,879.29 ha observable on all three dates. The area labels give the water coverage on each observation date.
+**One flood assessment across three dates.** In Rio Grande do Sul, Brazil, Sentinel-2 imagery shows open water expanding from April to May 2024 and receding by June. The lower row highlights OPERA DSWx-HLS open-water pixels within the 1,879.29 ha observable on all three dates. The area labels give the water coverage on each observation date. Contains modified Copernicus Sentinel data (2024). [OPERA DSWx-HLS, NASA PO.DAAC](https://doi.org/10.5067/OPDSW-PL3V1)
 
 <p align="center">
   <img src="assets/sample-sentinel-water.jpg" width="690" alt="Three Sentinel-2 observations above their open-water overlays. Open water covers 1.89 hectares on 21 April, 369.90 on 21 May, and 243.27 on 2 June.">
