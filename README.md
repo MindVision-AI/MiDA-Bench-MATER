@@ -25,6 +25,20 @@ Bars show the percentage of scenes in each split, with counts above the bars. BD
 
 Of the 500 evaluation scenes, 188 warrant no assessment. MATER's assessment executor is trained on 1,099 tool-use and reporting trajectories.
 
+### Dataset examples
+
+**One aerial image, three assessments.** In RescueNet scene 11028, a damaged building is visible at upper right and an obstruction crosses the road at lower left. The scene warrants three assessments: building damage, road impact, and local road blockage. The overlay shows the two corresponding classes in the original RescueNet annotation.
+
+<p align="center">
+  <img src="assets/sample-rescuenet.jpg" width="620" alt="RescueNet aerial observation beside its annotation, with the damaged building in orange and the blocked road in blue">
+</p>
+
+**One flood assessment across three dates.** In Rio Grande do Sul, Brazil, Sentinel-2 imagery shows open water expanding from April to May 2024 and receding by June. The lower row highlights OPERA DSWx-HLS open-water pixels within the 1,879.29 ha observable on all three dates. The area labels give the water coverage on each observation date.
+
+<p align="center">
+  <img src="assets/sample-sentinel-water.jpg" width="690" alt="Three Sentinel-2 observations above their open-water overlays. Open water covers 1.89 hectares on 21 April, 369.90 on 21 May, and 243.27 on 2 June.">
+</p>
+
 ### Main results
 
 Representative results on the 500-scene evaluation split (%).
@@ -121,6 +135,6 @@ scripts/            Data validation, benchmark execution, and metric aggregation
 configs/            Data, model, runtime, and training settings
 prompts/            Standing mission, tool schemas, and review rubrics
 docs/               Reproduction guide
-assets/             Animated teaser, assessment distribution, and title badge
+assets/             Animated teaser, benchmark figures, dataset examples, and title badge
 tests/              Regression tests
 ```
