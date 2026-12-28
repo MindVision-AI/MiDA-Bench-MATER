@@ -19,7 +19,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/arXiv-Coming%20soon-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv paper coming soon">&ensp;
-  <img src="https://img.shields.io/badge/Project%20Page-Coming%20soon-007ec6" alt="Project page coming soon">
+  <a href="https://elaxegan.github.io/mida-bench/"><img src="https://img.shields.io/badge/Page-Project-blue" alt="Project page"></a>
 </div>
 
 <br/>
