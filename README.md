@@ -11,8 +11,7 @@
 <div align="center">
   <sup>1</sup> School of Artificial Intelligence, Wuhan University<br>
   <sup>2</sup> Hangzhou Institute of Technology, Xidian University<br>
-  <sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University<br>
-  <sup>*</sup> Corresponding author
+  <sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University
 </div>
 
 <br/>
