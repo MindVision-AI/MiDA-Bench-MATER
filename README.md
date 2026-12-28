@@ -1,5 +1,29 @@
 # <img src="assets/mida-mark.svg" width="42" height="49" align="absmiddle" alt=""> From Queries to Missions: Learning When and What to Assess in Disaster Agents
 
+<div align="center">
+  <a href="https://openreview.net/profile?id=~Jianlong_He1">Jianlong He</a><sup>1</sup>,
+  <a href="https://openreview.net/profile?id=~Chuanming_zhu1">Chuanming Zhu</a><sup>1</sup>,
+  <a href="https://openreview.net/profile?id=~Liang_Liao3">Liang Liao</a><sup>2</sup>,
+  <a href="https://openreview.net/profile?id=~Jing_Xiao6">Jing Xiao</a><sup>1</sup>,
+  <a href="https://openreview.net/profile?id=~Yue_Zhou4">Yue Zhou</a><sup>3</sup>,
+  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1,*</sup>
+</div>
+<div align="center">
+  <sup>1</sup> School of Artificial Intelligence, Wuhan University<br>
+  <sup>2</sup> Hangzhou Institute of Technology, Xidian University<br>
+  <sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University<br>
+  <sup>*</sup> Corresponding author
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/arXiv-Coming%20soon-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv paper coming soon">&ensp;
+  <img src="https://img.shields.io/badge/Project%20Page-Coming%20soon-007ec6" alt="Project page coming soon">
+</div>
+
+<br/>
+
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/mater-demo-cover.jpg">
