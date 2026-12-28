@@ -9,9 +9,9 @@
   <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1,*</sup>
 </div>
 <div align="center">
-  <sub><sup>1</sup> School of Artificial Intelligence, Wuhan University</sub><br>
-  <sub><sup>2</sup> Hangzhou Institute of Technology, Xidian University</sub><br>
-  <sub><sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University</sub>
+  <sup>1</sup> School of Artificial Intelligence, Wuhan University<br>
+  <sup>2</sup> Hangzhou Institute of Technology, Xidian University<br>
+  <sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University
 </div>
 
 <br/>
