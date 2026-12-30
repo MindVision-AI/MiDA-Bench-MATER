@@ -6,18 +6,19 @@
   <a href="https://openreview.net/profile?id=~Liang_Liao3">Liang Liao</a><sup>2</sup>,
   <a href="https://openreview.net/profile?id=~Jing_Xiao6">Jing Xiao</a><sup>1</sup>,
   <a href="https://openreview.net/profile?id=~Yue_Zhou4">Yue Zhou</a><sup>3</sup>,
-  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1,*</sup>
+  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1,4,*</sup>
 </div>
 <div align="center">
   <sup>1</sup> School of Artificial Intelligence, Wuhan University<br>
   <sup>2</sup> Hangzhou Institute of Technology, Xidian University<br>
-  <sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University
+  <sup>3</sup> School of Geospatial Artificial Intelligence, East China Normal University<br>
+  <sup>4</sup> Institute for Math and AI, Wuhan
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/arXiv-Coming%20soon-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv paper coming soon">&ensp;
+  <a href="https://arxiv.org/abs/2612.46636"><img src="https://img.shields.io/badge/arXiv-2612.46636-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv:2612.46636"></a>&ensp;
   <a href="https://elaxegan.github.io/mida-bench/"><img src="https://img.shields.io/badge/Page-Project-blue" alt="Project page"></a>
 </div>
 
@@ -154,4 +155,18 @@ prompts/            Standing mission, tool schemas, and review rubrics
 docs/               Reproduction guide
 assets/             Animated teaser, benchmark figures, dataset examples, and title badge
 tests/              Regression tests
+```
+
+## Citation
+
+```bibtex
+@misc{he2026queriesmissionslearningassess,
+  title = {From Queries to Missions: Learning When and What to Assess in Disaster Agents},
+  author = {Jianlong He and Chuanming Zhu and Liang Liao and Jing Xiao and Yue Zhou and Chaofeng Chen},
+  year = {2026},
+  eprint = {2612.46636},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2612.46636}
+}
 ```
