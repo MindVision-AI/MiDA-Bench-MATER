@@ -19,7 +19,9 @@
 
 <div align="center">
   <a href="https://arxiv.org/abs/2612.46636"><img src="https://img.shields.io/badge/arXiv-2612.46636-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv:2612.46636"></a>&ensp;
-  <a href="https://elaxegan.github.io/mida-bench/"><img src="https://img.shields.io/badge/Page-Project-blue" alt="Project page"></a>
+  <a href="https://elaxegan.github.io/mida-bench/"><img src="https://img.shields.io/badge/Page-Project-blue" alt="Project page"></a>&ensp;
+  <img src="https://img.shields.io/badge/Dataset-Coming%20soon-16836b" alt="Dataset: Coming soon">&ensp;
+  <img src="https://img.shields.io/badge/Checkpoints-Coming%20soon-7356ad" alt="Checkpoints: Coming soon">
 </div>
 
 <br/>
